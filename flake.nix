@@ -48,8 +48,16 @@
       url = "github:nix-community/nur";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    solidcraft = {
+      url = "github:tangency-labs/solidcraft";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     steam-config-nix = {
       url = "github:different-name/steam-config-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    trilium-notes = {
+      url = "github:TriliumNext/Trilium/v0.107.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     zen-browser = {
