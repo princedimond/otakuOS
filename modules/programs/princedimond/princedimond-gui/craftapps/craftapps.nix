@@ -2,14 +2,17 @@
 {
   flake.modules.nixos.princedimond-gui =
     {
+      pkgs,
       ...
     }:
     {
+      environment.systemPackages = [
+        #inputs.solidcraft.packages.x86_64-linux.solidcraft
+      ];
       imports = [ inputs.nix-craftapps.nixosModules.default ];
       programs.craftapps = {
         enable = true;
         enableAll = true;
-        apps.solidcraft.enable = true;
         /*
           apps.photocraft.enable = true;
           apps.photocraft.enable = true;
