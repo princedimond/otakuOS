@@ -40,7 +40,7 @@
         dia
         #yed
         nix-ld
-        unstable.trilium-desktop
+        #unstable.trilium-desktop
         affine
         anytype
         siyuan

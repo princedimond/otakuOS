@@ -1,10 +1,10 @@
-{ ... }:
+{ inputs, ... }:
 {
   flake.modules.nixos.princedimond-gui =
     { pkgs, ... }:
     {
-      environment.systemPackages = with pkgs; [
-        trilium-notes
+      environment.systemPackages = [
+        inputs.trilium-notes.packages.x86_64-linux.desktop
       ];
     };
 
