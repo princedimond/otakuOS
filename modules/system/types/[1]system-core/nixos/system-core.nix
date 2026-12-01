@@ -1,7 +1,11 @@
+{inputs, ...}:
 {
   flake.modules.nixos.system-core =
     { config, pkgs, ... }:
     {
+      imports = with inputs.self.modules.nixos; [
+        core_system-core
+      ];
       age.secrets.attic-token.file = ../../../../../secrets/attic-token.age;
 
       nix.settings = {

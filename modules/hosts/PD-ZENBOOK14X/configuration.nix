@@ -6,7 +6,7 @@
 
     imports = with inputs.self.modules.nixos; [
       system-gaming
-      intelcpu
+      core_intelcpu
       impermanence
     ];
 

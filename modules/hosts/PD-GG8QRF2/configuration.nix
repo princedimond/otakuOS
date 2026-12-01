@@ -5,7 +5,7 @@
 
     imports = with inputs.self.modules.nixos; [
       system-desktop
-      intelcpu
+      core_intelcpu
       installer-iso-keys
     ];
 
