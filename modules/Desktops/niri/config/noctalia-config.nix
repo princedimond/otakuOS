@@ -33,6 +33,9 @@
       [control_center]
       sidebar = "full"
 
+      [widgets.workspaces]
+      hide_when_empty = true
+
       [desktop_widgets]
       enabled = false
       schema_version = 2

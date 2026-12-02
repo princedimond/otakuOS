@@ -20,6 +20,7 @@
       //
       // For example, with 2 workspaces + 1 empty, indices 3, 4, 5 and so on
       // will all refer to the 3rd workspace.
+      binds {
       Mod+1 { focus-workspace "1"; }
       Mod+2 { focus-workspace "2"; }
       Mod+3 { focus-workspace "3"; }
@@ -38,6 +39,7 @@
       Mod+Shift+7 { move-column-to-workspace "7"; }
       Mod+Shift+8 { move-column-to-workspace "8"; }
       Mod+Shift+9 { move-column-to-workspace "9"; }
+      }
     '';
   };
 }
