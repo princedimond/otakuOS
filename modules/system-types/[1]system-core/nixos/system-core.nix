@@ -6,7 +6,7 @@
       imports = with inputs.self.modules.nixos; [
         core_system-core
       ];
-      age.secrets.attic-token.file = ../../../../../secrets/attic-token.age;
+      age.secrets.attic-token.file = ../../../../secrets/attic-token.age;
 
       nix.settings = {
         substituters = [
