@@ -43,6 +43,30 @@
           geometry-corner-radius 12
           clip-to-geometry true
       }
+
+      //My Custom Window Rules
+      window-rule {
+        match app-id = "com.mitchellh.ghostty"
+        match app-id = "dev.zed.Zed"
+        open-maximized true
+        open-on-workspace "1"
+      };
+
+      window-rule {
+        match app-id = "zen-beta"
+        match app-id = "microsoft-edge"
+        open-maximized true
+        open-on-workspace "2"
+      };
+
+      window-rule {
+        match app-id = "ferdium"
+        match app-id = "discord"
+        open-maximized true
+        open-on-workspace "3"
+      };
+
+
     '';
   };
 }

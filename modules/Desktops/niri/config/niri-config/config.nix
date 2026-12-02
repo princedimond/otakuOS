@@ -14,6 +14,7 @@
       include "general.kdl"
       include "input.kdl"
       include "windowrules.kdl"
+      include "workspaces.kdl"
       include "animations.kdl"
     '';
   };
