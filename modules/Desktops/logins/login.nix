@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.modules.nixos.niri =
+  flake.modules.nixos.ly =
     { pkgs, ... }:
     {
       services.displayManager.ly = {
