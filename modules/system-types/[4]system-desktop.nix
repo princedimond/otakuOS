@@ -9,6 +9,7 @@
       zen-browser
       theme-general
       linux-cachyos
+      ly
     ];
   };
 
