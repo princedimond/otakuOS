@@ -20,10 +20,12 @@
         "hplipWithPlugin"
         "trilium-desktop"
         "windterm"
+        "discord-unwrapped"
+        "stirling-pdf-desktop"
       ];
       nixpkgs.config.permittedInsecurePackages = [
-        "ventoy-1.1.12"
-        "ventoy-qt5-1.1.12"
+        "ventoy-1.1.18"
+        "ventoy-qt5-1.1.18"
         "electron-40.10.5"
       ];
       environment.systemPackages = with pkgs; [
@@ -42,7 +44,7 @@
         nix-ld
         #unstable.trilium-desktop
         affine
-        anytype
+        #anytype
         siyuan
         #logseq
         joplin-desktop
@@ -51,7 +53,7 @@
         chirp
         kdePackages.konversation
         quasselClient
-        zoom
+        #zoom
         hubstaff
         proton-vpn
         microsoft-edge
