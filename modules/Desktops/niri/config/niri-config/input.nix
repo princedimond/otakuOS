@@ -34,7 +34,7 @@
               // accel-speed 0.2
               // accel-profile "flat"
               // scroll-method "two-finger"
-              // disabled-on-external-mouse
+               disabled-on-external-mouse
           }
 
           mouse {
