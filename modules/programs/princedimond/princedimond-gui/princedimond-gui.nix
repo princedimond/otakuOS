@@ -35,7 +35,7 @@
         #element-desktop
         onlyoffice-desktopeditors
         #kdePackages.calligra
-        libreoffice-qt-fresh
+        #libreoffice-qt
         stirling-pdf-desktop
         freeplane
         chirp
