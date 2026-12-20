@@ -16,6 +16,7 @@
   flake.modules.homeManager.catppuccin-gui =
     { pkgs, ... }:
     {
+      home.pointerCursor.enable = true;
       catppuccin = {
         cursors.enable = true;
       };
