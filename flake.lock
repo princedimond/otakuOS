@@ -409,11 +409,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794806634,
-        "narHash": "sha256-pEsyilE+Wg7ILsDxrj6Jr+DvgSkRwkui8Mu4YEcM7bE=",
+        "lastModified": 1797658293,
+        "narHash": "sha256-dpbi3C6pWSRPCWvVeamy78Dtz19zuSl5xunD86b1nNA=",
         "owner": "olafkfreund",
         "repo": "nix-craftapps",
-        "rev": "ed9067144859fce25a3c37df0d0bd0589676cd22",
+        "rev": "0b7c024d2c1dff0d1a2367819d549dd467be0970",
         "type": "github"
       },
       "original": {
@@ -735,11 +735,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796344250,
-        "narHash": "sha256-TGR4gNfW05ag+4nQXVz8rvMHSzVtQbCPlxtZWMyc1AA=",
+        "lastModified": 1797725795,
+        "narHash": "sha256-4tkYkYuseohD/UBkVgD7us1qoonLFVJup0nLQfQulcY=",
         "owner": "tangency-labs",
         "repo": "solidcraft",
-        "rev": "fda80deb3982441ee2fb74237b70800c2656d163",
+        "rev": "2ed7346056fcbe86198240f2cad44906d77f97e5",
         "type": "github"
       },
       "original": {
