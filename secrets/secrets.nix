@@ -27,6 +27,7 @@ in
   "iso-master-pub.age".publicKeys = all;
   "iso-master-key.age".publicKeys = [
     princedimond
+    PD-ZENBOOK14X
     PD-GG8QRF2
     PD-5CG84633PQ
     master

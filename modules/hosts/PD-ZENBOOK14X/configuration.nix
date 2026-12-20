@@ -8,6 +8,7 @@
       system-gaming
       core_intelcpu
       impermanence
+      installer-iso-keys
     ];
 
     home-manager.sharedModules = with inputs.self.modules.homeManager; [
