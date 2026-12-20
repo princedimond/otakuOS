@@ -150,7 +150,7 @@ cat << EOF > /tmp/installer/$configName/modules/hosts/$newHostname/filesystems.n
     { pkgs, config, ... }:
     {
       imports = with inputs.self.modules.nixos; [
-        disko-encrypted
+        disko-encrypted-swap
       ];
 
       disko.device = "$installDiskID";
