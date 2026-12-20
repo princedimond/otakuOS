@@ -193,7 +193,7 @@ cat << EOF > /tmp/installer/$configName/modules/hosts/$newHostname/configuration
 
     imports = with inputs.self.modules.nixos; [
       $systemType
-      impermenance
+      impermanence
     ];
 
     home-manager.sharedModules = with inputs.self.modules.homeManager; [
