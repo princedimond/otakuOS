@@ -33,7 +33,7 @@ initializeDependencies() {
 }
 
 listSystemTypes() {
-  ls "/tmp/installer/$configName/modules/system/types/" | cut -c 4- | sed 's/\.nix$//'
+  ls "/tmp/installer/$configName/modules/system-types/" | cut -c 4- | sed 's/\.nix$//'
 }
 
 askForConfig() {
