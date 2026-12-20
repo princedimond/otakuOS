@@ -24,6 +24,10 @@ in
   "pdssh-pub.age".publicKeys = all;
   "pdssh-private.age".publicKeys = all;
   "pdpwd.age".publicKeys = all;
+  "hermes-env.age".publicKeys = [
+    princedimond
+    master
+  ];
   "iso-master-pub.age".publicKeys = all;
   "iso-master-key.age".publicKeys = [
     princedimond
