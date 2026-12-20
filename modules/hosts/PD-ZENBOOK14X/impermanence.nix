@@ -40,7 +40,7 @@
         ];
 
         files = [
-          ".local/share/recently-used.xbel" # file manager recently used
+          #".local/share/recently-used.xbel" # file manager recently used
           ".local/share/user-places.xbel" # file manager bookmarks
           ".local/share/user-places.xbel.bak"
           ".local/state/lesshst" # history of search for "less"
