@@ -8,6 +8,7 @@
       zsh
       catppuccin-cli
       dev
+      fail2ban
     ];
   };
 
