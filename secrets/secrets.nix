@@ -22,6 +22,11 @@ let
   all = users ++ systems;
 in
 {
+  #Container Secrets
+  "forgejo.age".publicKeys = [ princedimond PD-MXL9113RDX ];
+  "forgejo-db.age".publicKeys = [ princedimond PD-MXL9113RDX ];
+
+  #Device Secrets
   "git-credentials.age".publicKeys = all;
   "pdssh-pub.age".publicKeys = all;
   "pdssh-private.age".publicKeys = all;
