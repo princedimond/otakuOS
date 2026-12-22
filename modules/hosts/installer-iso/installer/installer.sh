@@ -167,7 +167,7 @@ cat << EOF > /tmp/installer/$configName/modules/hosts/$newHostname/filesystems.n
     { pkgs, config, ... }:
     {
       imports = with inputs.self.modules.nixos; [
-        disko
+        disko-swap
       ];
 
       disko.device = "$installDiskID";
