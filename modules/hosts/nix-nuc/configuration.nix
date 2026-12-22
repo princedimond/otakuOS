@@ -6,6 +6,9 @@
     imports = with inputs.self.modules.nixos; [
       system-cli
       impermanence
+      hermes-agent
+      searxng
+      podman
     ];
 
     home-manager.sharedModules = with inputs.self.modules.homeManager; [
