@@ -23,8 +23,8 @@ let
 in
 {
   #Container Secrets
-  "forgejo.age".publicKeys = [ princedimond PD-MXL9113RDX ];
-  "forgejo-db.age".publicKeys = [ princedimond PD-MXL9113RDX ];
+  "forgejo.age".publicKeys = [ master princedimond PD-MXL9113RDX ];
+  "forgejo-db.age".publicKeys = [ master princedimond PD-MXL9113RDX ];
 
   #Device Secrets
   "git-credentials.age".publicKeys = all;
