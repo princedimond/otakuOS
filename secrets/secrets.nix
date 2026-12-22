@@ -27,6 +27,8 @@ in
   #Container Secrets
   "forgejo.age".publicKeys = [ master princedimond PD-MXL9113RDX ];
   "forgejo-db.age".publicKeys = [ master princedimond PD-MXL9113RDX ];
+  "netbird.age".publicKeys = [ master princedimond PD-MXL9113RDX ];
+  "netbird-setup.age".publicKeys = all;
 
   #Device Secrets
   "git-credentials.age".publicKeys = all;
@@ -36,6 +38,7 @@ in
   "hermes-env.age".publicKeys = [
     princedimond
     master
+    nix-nuc
   ];
   "iso-master-pub.age".publicKeys = all;
   "iso-master-key.age".publicKeys = [
