@@ -40,7 +40,7 @@ in
     princedimond
     PD-MXL9113RDX
   ];
-  "netbird-setup.age".publicKeys = all;
+  "netbird-setupkey.age".publicKeys = all;
 
   #Device Secrets
   "git-credentials.age".publicKeys = all;
