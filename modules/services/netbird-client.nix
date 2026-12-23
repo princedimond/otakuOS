@@ -2,6 +2,7 @@
 {
   flake.modules.nixos.netbird-client =
     {
+      pkgs,
       config,
       lib,
       options,
@@ -33,6 +34,7 @@
             };
 
           };
+          services.netbird.package = pkgs.unstable.netbird;
         }
         (lib.optionalAttrs (options ? environment.persistence) {
           environment.persistence."/persist".directories = [
