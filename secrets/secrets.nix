@@ -25,9 +25,21 @@ let
 in
 {
   #Container Secrets
-  "forgejo.age".publicKeys = [ master princedimond PD-MXL9113RDX ];
-  "forgejo-db.age".publicKeys = [ master princedimond PD-MXL9113RDX ];
-  "netbird.age".publicKeys = [ master princedimond PD-MXL9113RDX ];
+  "forgejo.age".publicKeys = [
+    master
+    princedimond
+    PD-MXL9113RDX
+  ];
+  "forgejo-db.age".publicKeys = [
+    master
+    princedimond
+    PD-MXL9113RDX
+  ];
+  "netbird.age".publicKeys = [
+    master
+    princedimond
+    PD-MXL9113RDX
+  ];
   "netbird-setup.age".publicKeys = all;
 
   #Device Secrets
@@ -38,7 +50,7 @@ in
   "cloudflare-api.age".publicKeys = [
     princedimond
     master
-    nix-nuc
+    PD-MXL9113RDX
   ];
   "hermes-env.age".publicKeys = [
     princedimond

@@ -12,6 +12,8 @@
 
       #Containers
       forgejo
+      caddy
+      netbird
     ];
 
     home-manager.sharedModules = with inputs.self.modules.homeManager; [
