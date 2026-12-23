@@ -9,6 +9,7 @@
       catppuccin-cli
       dev
       fail2ban
+      netbird-client
     ];
   };
 
