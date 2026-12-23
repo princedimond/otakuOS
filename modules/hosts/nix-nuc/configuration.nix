@@ -9,6 +9,8 @@
       hermes-agent
       searxng
       podman
+      caddy
+      netbird
     ];
 
     home-manager.sharedModules = with inputs.self.modules.homeManager; [

@@ -35,6 +35,11 @@ in
   "pdssh-pub.age".publicKeys = all;
   "pdssh-private.age".publicKeys = all;
   "pdpwd.age".publicKeys = all;
+  "cloudflare-api.age".publicKeys = [
+    princedimond
+    master
+    nix-nuc
+  ];
   "hermes-env.age".publicKeys = [
     princedimond
     master
