@@ -14,6 +14,7 @@
       forgejo
       caddy
       netbird
+      netbird-sync
     ];
 
     home-manager.sharedModules = with inputs.self.modules.homeManager; [

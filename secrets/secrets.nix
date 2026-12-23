@@ -41,6 +41,11 @@ in
     PD-MXL9113RDX
   ];
   "netbird-setupkey.age".publicKeys = all;
+  "netbird-apikey.age".publicKeys = [
+    princedimond
+    master
+    PD-MXL9113RDX
+  ];
 
   #Device Secrets
   "git-credentials.age".publicKeys = all;
